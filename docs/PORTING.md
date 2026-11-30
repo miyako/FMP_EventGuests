@@ -97,6 +97,15 @@ render one code per call. Every pitfall below was hit and verified:
 - Verify printed output by rendering it (OCR / image), never by file size —
   a valid-size PDF can still be blank.
 
+## List boxes
+
+- A list box bound to a collection or entity selection (`Form.guests` with
+  `This.xxx` columns) must declare **`"listboxType": "collection"`** in the
+  form JSON. Absent, it defaults to the array type: headers render, rows do
+  not, and nothing errors. (`dataSourceTypeHint` is a different property --
+  columns/inputs/tabs only.) Verified by capture: 11 guest rows appear once
+  the property is set.
+
 ## Other findings
 
 - `Append text to document` takes a document reference, not a path (error 13);
