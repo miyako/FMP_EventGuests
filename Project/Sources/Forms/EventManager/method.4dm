@@ -5,5 +5,7 @@ $event:=FORM Event
 Case of 
 	: ($event.code=On Unload)
 		  // persist edits made directly in the event fields
-		Form.event.save()
+		If (Form.event#Null)
+			Form.event.save()
+		End if 
 End case 

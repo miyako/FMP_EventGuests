@@ -31,8 +31,9 @@
           "width": 180,
           "height": 180,
           "events": [
-            "onEndURLLoading"
-          ]
+            "onLoad"
+          ],
+          "webEngine": "system"
         }
       }
     }

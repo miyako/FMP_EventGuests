@@ -91,8 +91,7 @@
         "inpTime": {
           "type": "input",
           "dataSource": "Form.event.eventTime",
-          "dataSourceTypeHint": "time",
-          "timeFormat": "HH_MM_SS",
+          "dataSourceTypeHint": "text",
           "left": 344,
           "top": 100,
           "width": 76,

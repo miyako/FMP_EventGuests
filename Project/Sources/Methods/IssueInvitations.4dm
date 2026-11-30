@@ -30,6 +30,7 @@ For each ($guest; $guests)
 		$eventFolder:=$out.folder(String($event.ID))
 		$eventFolder.create()
 		$path:=$eventFolder.file("invitation_"+String($guest.perEventNumber)+".pdf").platformPath
+		$path:=Convert path system to POSIX($path)
 		invGuestName:=$guest.name
 		invGuestCode:=$guest.guestCode
 		invEventName:=$event.name
@@ -44,8 +45,28 @@ For each ($guest; $guests)
 		PRINT FORM("Invitation")
 		CLOSE PRINTING JOB
 
+		  // the PDF is written asynchronously after the job closes (20 R4+):
+		  // wait until the file exists AND its size has stabilized above a
+		  // real-content threshold, otherwise quitting early truncates it
 		$file:=File($path; fk posix path)
-		If ($file.exists)
+		var $waited : Integer
+		var $lastSize : Integer
+		var $done : Boolean
+		$lastSize:=-1
+		While (($waited<200) && (Not($done)))
+			If ($file.exists)
+				If (($file.size>1000) && ($file.size=$lastSize))
+					$done:=True
+				Else 
+					$lastSize:=$file.size
+				End if 
+			End if 
+			If (Not($done))
+				DELAY PROCESS(Current process; 3)
+				$waited+=1
+			End if 
+		End while 
+		If ($file.exists) && ($file.size>1000)
 			$blob:=$file.getContent()
 			$guest.invitationPDF:=$blob
 			$guest.invitationCreated:=True

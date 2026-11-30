@@ -15,7 +15,9 @@
   "windowTitle": "招待状",
   "destination": "detailPrinter",
   "pages": [
-    { "objects": {} },
+    {
+      "objects": {}
+    },
     {
       "objects": {
         "txtCompany": {
@@ -166,5 +168,7 @@
         }
       }
     }
-  ]
+  ],
+  "markerHeader": 0,
+  "markerBody": 540
 }

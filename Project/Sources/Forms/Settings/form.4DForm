@@ -15,7 +15,9 @@
   "windowTitle": "設定",
   "destination": "detailScreen",
   "pages": [
-    { "objects": {} },
+    {
+      "objects": {}
+    },
     {
       "objects": {
         "lblCompany": {
@@ -40,7 +42,7 @@
           "text": "管理者パスワード",
           "left": 24,
           "top": 60,
-          "width": 90,
+          "width": 130,
           "height": 20
         },
         "inpPass1": {
@@ -48,9 +50,9 @@
           "dataSource": "Form.password1",
           "dataSourceTypeHint": "text",
           "passwordChar": "*",
-          "left": 120,
+          "left": 160,
           "top": 60,
-          "width": 280,
+          "width": 240,
           "height": 20
         },
         "lblPass2": {
@@ -58,7 +60,7 @@
           "text": "パスワード確認",
           "left": 24,
           "top": 88,
-          "width": 90,
+          "width": 130,
           "height": 20
         },
         "inpPass2": {
@@ -66,9 +68,9 @@
           "dataSource": "Form.password2",
           "dataSourceTypeHint": "text",
           "passwordChar": "*",
-          "left": 120,
+          "left": 160,
           "top": 88,
-          "width": 280,
+          "width": 240,
           "height": 20
         },
         "btnSave": {
@@ -79,7 +81,9 @@
           "width": 80,
           "height": 28,
           "method": "ObjectMethods/btnSave.4dm",
-          "events": ["onClick"],
+          "events": [
+            "onClick"
+          ],
           "defaultButton": true
         },
         "btnClose": {

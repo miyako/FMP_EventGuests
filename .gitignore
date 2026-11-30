@@ -27,3 +27,6 @@ Thumbs.db
 # fmptools dumps and scratch output (see docs/PORTING.md)
 /build/
 /output/
+
+# generated invitation PDFs (test output)
+/invitations/

@@ -20,7 +20,7 @@ If ($settings=Null)
 		$event.name:=$events.name
 		$event.venue:=$events.venue
 		$event.eventDate:=Date($events.date)
-		$event.eventTime:=Time($events.time)
+		$event.eventTime:=$events.time
 		$event.save()
 		$events.ID:=$event.ID
 	End for each 
