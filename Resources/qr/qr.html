@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset='utf-8' />
+ <title>QR engine</title>
+ <script src='qrcode.js'></script>
+ <script src='qrcode_UTF8.js'></script>
+ <script>
+ function makeQR(text, ecl, dotSize, marginSize) {
+  try {
+   qrcode.stringToBytes = qrcode.stringToBytesFuncs['UTF-8'];
+   var qr = qrcode(0, ecl || 'M');
+   qr.addData(text);
+   qr.make();
+   var img = qr.createImgTag(dotSize || 4, marginSize || 8);
+   return img.match(/"(.*?)"/)[1];
+  } catch (e) {
+   return 'ERR:' + e;
+  }
+ }
+ </script>
+</head>
+<body></body>
+</html>

@@ -1,0 +1,794 @@
+{
+ "settings": {
+  "companyName": "rrr",
+  "adminPassword": "1"
+ },
+ "events": [
+  {
+   "name": "梅まつりin奈良駅",
+   "venue": "奈良駅前広場",
+   "date": "2024-02-29",
+   "time": "10:00:00"
+  },
+  {
+   "name": "京都駅前梅まつり",
+   "venue": "京都駅前広場",
+   "date": "2024-03-15",
+   "time": "9:00:00"
+  },
+  {
+   "name": "桜島フェスタ",
+   "venue": "鹿児島駅前広場",
+   "date": "2023-11-03",
+   "time": "8:00:00"
+  },
+  {
+   "name": "モノづくり展",
+   "venue": "鹿児島中央駅前広場",
+   "date": "2023-11-29",
+   "time": "10:0:00"
+  },
+  {
+   "name": "車の展示会",
+   "venue": "三重県駅前広場",
+   "date": "2024-06-11",
+   "time": "10:00:00"
+  },
+  {
+   "name": "信楽焼展",
+   "venue": "滋賀県駅前広場",
+   "date": "2024-09-18",
+   "time": "11:00:00"
+  },
+  {
+   "name": "青島マラソン大会",
+   "venue": "宮崎県駅前広場",
+   "date": "2024-12-19",
+   "time": "13:00:00"
+  },
+  {
+   "name": "海産物物産展",
+   "venue": "北海道駅前広場",
+   "date": "2025-01-16",
+   "time": "15:00:00"
+  },
+  {
+   "name": "北海道物産展",
+   "venue": "南海なんば駅前広場",
+   "date": "2024-05-05",
+   "time": "14:00:00"
+  }
+ ],
+ "guests": [
+  {
+   "name": "山田太郎",
+   "attended": true,
+   "eventNo": 1,
+   "invitationCreated": true,
+   "guestCode": "9DDA1128-9A8B-FD4B-BCF6-6D5BB2A7386F",
+   "email": "pogi@rorakuyta.gom",
+   "perEventNumber": 1,
+   "mailSent": true
+  },
+  {
+   "name": "山本真紀子",
+   "attended": false,
+   "eventNo": 0,
+   "invitationCreated": false,
+   "guestCode": "B4A1DE48-6E22-6B49-B4EF-58C5C6A58D3A",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 1,
+   "mailSent": false
+  },
+  {
+   "name": "山本花子",
+   "attended": false,
+   "eventNo": 0,
+   "invitationCreated": false,
+   "guestCode": "4DA5E9AD-CD97-B54F-81C8-C323E43545F5",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 1,
+   "mailSent": false
+  },
+  {
+   "name": "山本真紀子",
+   "attended": true,
+   "eventNo": 1,
+   "invitationCreated": true,
+   "guestCode": "118715E5-E8E4-2847-90D6-D335A1D1B80A",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "山本花子",
+   "attended": true,
+   "eventNo": 1,
+   "invitationCreated": false,
+   "guestCode": "28DB3FEF-3400-4A49-BAAB-8A12D7E1C57C",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 3,
+   "mailSent": false
+  },
+  {
+   "name": "山本そのこ",
+   "attended": true,
+   "eventNo": 1,
+   "invitationCreated": true,
+   "guestCode": "6A46EF57-AAD3-FA49-A0D9-03B94D2A7E55",
+   "email": "sonoko@gmail.co",
+   "perEventNumber": 4,
+   "mailSent": false
+  },
+  {
+   "name": "山本良子",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": false,
+   "guestCode": "D75D920E-1049-034B-8537-AB91F92104C3",
+   "email": "yoshiko@gmail.co",
+   "perEventNumber": 5,
+   "mailSent": false
+  },
+  {
+   "name": "園田真紀子",
+   "attended": false,
+   "eventNo": 3,
+   "invitationCreated": false,
+   "guestCode": "56C02DFF-A161-5746-B858-AEC83AB885D5",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 1,
+   "mailSent": false
+  },
+  {
+   "name": "東花子",
+   "attended": false,
+   "eventNo": 3,
+   "invitationCreated": false,
+   "guestCode": "514229F8-7A6C-CB47-B2E9-57BADCA92FDC",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "山本真紀子",
+   "attended": false,
+   "eventNo": 4,
+   "invitationCreated": false,
+   "guestCode": "6338299D-704B-F942-8112-D7E8A3EAD7DA",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 1,
+   "mailSent": false
+  },
+  {
+   "name": "山本花子",
+   "attended": false,
+   "eventNo": 4,
+   "invitationCreated": false,
+   "guestCode": "2E0418D7-545D-2244-8665-C6A1329CF878",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "中野真紀子",
+   "attended": false,
+   "eventNo": 4,
+   "invitationCreated": false,
+   "guestCode": "86D7BF4E-B343-B642-B258-807AE31F69CD",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 3,
+   "mailSent": false
+  },
+  {
+   "name": "中田花子",
+   "attended": false,
+   "eventNo": 4,
+   "invitationCreated": false,
+   "guestCode": "C22E882D-31DF-C844-B89D-C69810E79B97",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 4,
+   "mailSent": false
+  },
+  {
+   "name": "太田真紀子",
+   "attended": false,
+   "eventNo": 4,
+   "invitationCreated": false,
+   "guestCode": "E61A9517-44C5-4642-9816-228168E4560F",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 5,
+   "mailSent": false
+  },
+  {
+   "name": "太田花子",
+   "attended": false,
+   "eventNo": 4,
+   "invitationCreated": false,
+   "guestCode": "A8C7BA52-6280-AE42-9752-097F61668323",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 6,
+   "mailSent": false
+  },
+  {
+   "name": "京都真紀子",
+   "attended": false,
+   "eventNo": 2,
+   "invitationCreated": true,
+   "guestCode": "78C374BF-2F89-9144-ACF4-9C13FCEB6EBF",
+   "email": "makiko@gmail.co",
+   "perEventNumber": 1,
+   "mailSent": true
+  },
+  {
+   "name": "京都花子",
+   "attended": false,
+   "eventNo": 2,
+   "invitationCreated": true,
+   "guestCode": "77B28DBD-34E5-7349-8172-9A836CB936EE",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "京都タロウ",
+   "attended": false,
+   "eventNo": 2,
+   "invitationCreated": true,
+   "guestCode": "E8F32D6A-E4E7-A44A-AB40-0FA017749E4D",
+   "email": "taro@gmail.co",
+   "perEventNumber": 3,
+   "mailSent": false
+  },
+  {
+   "name": "青森真紀子",
+   "attended": false,
+   "eventNo": 8,
+   "invitationCreated": true,
+   "guestCode": "22851B55-6EA8-3E4A-86BF-2A4C8FDEC452",
+   "email": "pogi@rorakuyta.gom",
+   "perEventNumber": 1,
+   "mailSent": true
+  },
+  {
+   "name": "秋田花子",
+   "attended": false,
+   "eventNo": 8,
+   "invitationCreated": true,
+   "guestCode": "ECEB016F-B41B-7F4E-A541-A417A01FAA08",
+   "email": "hanako@gmail.co",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "澤田 一郎",
+   "attended": false,
+   "eventNo": 9,
+   "invitationCreated": true,
+   "guestCode": "B6B4434F-2419-8D4A-8E6B-C4F9AC2C655B",
+   "email": "sunya298@macr2.com",
+   "perEventNumber": 1,
+   "mailSent": true
+  },
+  {
+   "name": "山本 太郎",
+   "attended": true,
+   "eventNo": 9,
+   "invitationCreated": true,
+   "guestCode": "840DDB7D-8FFC-EE4F-A4CD-61509E13B02D",
+   "email": "dopipya@merry.pink",
+   "perEventNumber": 2,
+   "mailSent": true
+  },
+  {
+   "name": "麻生 二郎",
+   "attended": false,
+   "eventNo": 9,
+   "invitationCreated": false,
+   "guestCode": "788A61D1-2FDD-3145-BF65-88DA3BB50224",
+   "email": "byarakuzo@nezumi.be",
+   "perEventNumber": 3,
+   "mailSent": true
+  },
+  {
+   "name": "河野 三郎",
+   "attended": false,
+   "eventNo": 9,
+   "invitationCreated": false,
+   "guestCode": "501E5EE3-C03C-9344-B607-054D2B74C42D",
+   "email": "byoyutipi@owleyes.ch",
+   "perEventNumber": 4,
+   "mailSent": true
+  },
+  {
+   "name": "浦島 四郎",
+   "attended": false,
+   "eventNo": 9,
+   "invitationCreated": true,
+   "guestCode": "3B562BC2-159C-EB44-A26C-CD6D8A1FB264",
+   "email": "gabi756@cocoro.uk",
+   "perEventNumber": 5,
+   "mailSent": true
+  },
+  {
+   "name": "山下玲奈",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": true,
+   "guestCode": "A3117BBC-615E-4FBE-9CB7-19DDC5763C62",
+   "email": "pogi@rorakuyta.gom",
+   "perEventNumber": 6,
+   "mailSent": false
+  },
+  {
+   "name": "花田朋美",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": true,
+   "guestCode": "E5DDF974-A869-554D-83E8-512C1F8C82F3",
+   "email": "pogi@rorakuyta.gom",
+   "perEventNumber": 7,
+   "mailSent": false
+  },
+  {
+   "name": "佐久間徹",
+   "attended": false,
+   "eventNo": 6,
+   "invitationCreated": false,
+   "guestCode": "4AD7DFFB-0CC9-EC45-90AF-3112223E4E08",
+   "email": "asama@gmail.co.jp",
+   "perEventNumber": 1,
+   "mailSent": false
+  },
+  {
+   "name": "高浜裕二",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": false,
+   "guestCode": "DDA82FC3-B565-BF49-A823-E2477353AE34",
+   "email": "yuji-t@abc.de.fg",
+   "perEventNumber": 8,
+   "mailSent": false
+  },
+  {
+   "name": "平岡賢治",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": false,
+   "guestCode": "699BCC68-5E9F-BD42-B945-4697194E535F",
+   "email": "khiraoka@dog.cat",
+   "perEventNumber": 9,
+   "mailSent": false
+  },
+  {
+   "name": "遠藤彰子",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": false,
+   "guestCode": "9D9B2C1C-A0B8-F640-B10B-3127C9787CDA",
+   "email": "endo@endo-industory.co",
+   "perEventNumber": 10,
+   "mailSent": false
+  },
+  {
+   "name": "アレキサンドロ・ディエゴ・マルコス",
+   "attended": false,
+   "eventNo": 1,
+   "invitationCreated": false,
+   "guestCode": "F88096F0-EA44-1D4B-A9EB-DEE507E7EF65",
+   "email": "arex@abcd.efg",
+   "perEventNumber": 11,
+   "mailSent": false
+  },
+  {
+   "name": "安藤慎一",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "DC7CEEA6-0200-7E49-8217-C3BBDA6D1E02",
+   "email": "shinichi_andou@kiwdpybnh.in.irt",
+   "perEventNumber": 1,
+   "mailSent": false
+  },
+  {
+   "name": "橋口忠良",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "75129220-25EB-254E-B61E-BD1BE0BDDE73",
+   "email": "tadayoshi2512@ymhbzhe.kp",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "亀田節夫",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "0F25C907-3F12-2F42-9537-1EE00CA4B621",
+   "email": "hjjlghsetsuo0313@geqqdwabrw.ld",
+   "perEventNumber": 3,
+   "mailSent": false
+  },
+  {
+   "name": "堀口和島",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "DE480191-AEB0-C643-8881-290527DA817F",
+   "email": "wajima_horiguchi@dmktupz.icf",
+   "perEventNumber": 4,
+   "mailSent": false
+  },
+  {
+   "name": "春日勇治",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "4A81A0CF-1167-A942-813E-C569F748F5B5",
+   "email": "yuuji_kasuga@cmartqvrwq.rfa",
+   "perEventNumber": 5,
+   "mailSent": false
+  },
+  {
+   "name": "古賀彦太郎",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "0C5D66E2-D2F2-7745-9350-7DD6DE21AE80",
+   "email": "Hikotarou_Koga@fwwv.cqw",
+   "perEventNumber": 6,
+   "mailSent": false
+  },
+  {
+   "name": "柳川平八郎",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "E24EBF5D-00FF-FE48-B69B-8F0900A4186D",
+   "email": "ht=lmaccrheihachirou7805@zlzanegub.nr",
+   "perEventNumber": 7,
+   "mailSent": false
+  },
+  {
+   "name": "石野裕紀",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "746FC84F-EBD1-FC47-9E59-F6159437D67F",
+   "email": "yuki004@kapngomxe.jaz",
+   "perEventNumber": 8,
+   "mailSent": false
+  },
+  {
+   "name": "西脇心優",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "1C2592AB-BD59-C04A-8B6C-0C7F2892ED29",
+   "email": "miyunishiwaki@lpoaqp.hzk",
+   "perEventNumber": 9,
+   "mailSent": false
+  },
+  {
+   "name": "篠田一子",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "C1304642-C603-194D-9612-F730E4E8925D",
+   "email": "oshinoda@plyxmrjxl.kx",
+   "perEventNumber": 10,
+   "mailSent": false
+  },
+  {
+   "name": "森川文二",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "718D8B15-2956-6443-9145-904E8E52C386",
+   "email": "bunjimorikawa@rpue.ftt",
+   "perEventNumber": 11,
+   "mailSent": false
+  },
+  {
+   "name": "田所翔大",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "1C311E98-B066-C045-A9B0-8506C43D65C6",
+   "email": "xxy-vij=bayendoshoudai423@wqvwskpl.eg",
+   "perEventNumber": 12,
+   "mailSent": false
+  },
+  {
+   "name": "梅原信彦",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "017ABB58-DA9F-A547-8677-342F83E950A1",
+   "email": "nobuhiko_umehara@hqfwrrog.vjkza.ny",
+   "perEventNumber": 13,
+   "mailSent": false
+  },
+  {
+   "name": "東野満夫",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "ECAEBD62-2A9C-C843-9097-A16D113FEA6F",
+   "email": "ohigashino@pznhxnfqzc.zh",
+   "perEventNumber": 14,
+   "mailSent": false
+  },
+  {
+   "name": "西口幸一",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "9BE3D3C9-55A5-7A42-AE01-C1EB303EF184",
+   "email": "kouichi_nishiguchi@euynejdm.bi",
+   "perEventNumber": 15,
+   "mailSent": false
+  },
+  {
+   "name": "金丸綾乃",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "A5654C5B-D938-E24E-8D10-8A306A24C876",
+   "email": "ayano4399@lcsvv.ojs",
+   "perEventNumber": 16,
+   "mailSent": false
+  },
+  {
+   "name": "深谷安則",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "192A234F-A939-B74B-B551-81321C10117B",
+   "email": "yasunori944@xksnkycd.azi",
+   "perEventNumber": 17,
+   "mailSent": false
+  },
+  {
+   "name": "丸山由利子",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "6331D254-0916-B949-881D-49F7B5382223",
+   "email": "yuriko_maruyama@nhmm.kue",
+   "perEventNumber": 18,
+   "mailSent": false
+  },
+  {
+   "name": "小堀新一郎",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "C7A4D1BA-5A59-A946-9E12-89AF6E73A896",
+   "email": "shinichirou2987@enkpnvqny.is",
+   "perEventNumber": 19,
+   "mailSent": false
+  },
+  {
+   "name": "滝口陽丸",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "40629B3C-9857-0D45-82BA-320AF257A3CD",
+   "email": "himaru95369@hecejbve.hj",
+   "perEventNumber": 20,
+   "mailSent": false
+  },
+  {
+   "name": "西原紗菜",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "07F3F6BD-5F12-E346-90E1-5DEA62D5C95B",
+   "email": "sananishihara@mdixepg.vr",
+   "perEventNumber": 21,
+   "mailSent": false
+  },
+  {
+   "name": "住田玲二",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "84E18E96-36BC-5D42-ABCA-47FA60B907E5",
+   "email": "reiji45455@pmysofcsx.cel",
+   "perEventNumber": 22,
+   "mailSent": false
+  },
+  {
+   "name": "小野基之",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "7A089B18-8B70-FD41-84C1-3D1A76711967",
+   "email": "motoyuki45924@kwvd.lpdsn.upa",
+   "perEventNumber": 23,
+   "mailSent": false
+  },
+  {
+   "name": "広川沙也佳",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "37C0C549-8E54-C84F-B36A-99A6C1780E6C",
+   "email": "sayaka650@qijuf.vst",
+   "perEventNumber": 24,
+   "mailSent": false
+  },
+  {
+   "name": "陳瑠奈",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "DB70AEDD-2083-F04C-9751-295151B91464",
+   "email": "runa667@nknauny.ok",
+   "perEventNumber": 25,
+   "mailSent": false
+  },
+  {
+   "name": "乾希美",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "E4DF6D3F-000F-814D-8D22-33DFBBE2D5F2",
+   "email": "kimi_inui@gzeq.mgcb.uz",
+   "perEventNumber": 26,
+   "mailSent": false
+  },
+  {
+   "name": "中野亜弓",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "178F95FD-9500-9E41-BC88-1D2317C8B903",
+   "email": "ayumi_nakano@onvrre.tb",
+   "perEventNumber": 27,
+   "mailSent": false
+  },
+  {
+   "name": "梅原成",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "FE918F8E-1A20-304B-88C4-1606D5582D96",
+   "email": "Sei_Umehara@cids.cxm",
+   "perEventNumber": 28,
+   "mailSent": false
+  },
+  {
+   "name": "米沢花帆",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "ADC6FECD-A551-AC41-BDCD-872BFA990165",
+   "email": "kaho610@iqmukktgh.cf",
+   "perEventNumber": 29,
+   "mailSent": false
+  },
+  {
+   "name": "神山奈保美",
+   "attended": false,
+   "eventNo": 7,
+   "invitationCreated": false,
+   "guestCode": "E4A9F162-59C6-9341-80C6-B2E9D4E14738",
+   "email": "ikamiyama@hlgw.as",
+   "perEventNumber": 30,
+   "mailSent": false
+  },
+  {
+   "name": "徳大寺慎太郎",
+   "attended": false,
+   "eventNo": 5,
+   "invitationCreated": true,
+   "guestCode": "A8CB01AF-5549-2646-A555-FE4F047860A2",
+   "email": "risi@gorigakso.gom",
+   "perEventNumber": 1,
+   "mailSent": true
+  },
+  {
+   "name": "海江田千里",
+   "attended": false,
+   "eventNo": 5,
+   "invitationCreated": true,
+   "guestCode": "53FF0F92-3ACC-2A48-BA41-55C793E5FBF3",
+   "email": "risi@gorigakso.gom",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "浜田康介",
+   "attended": false,
+   "eventNo": 5,
+   "invitationCreated": true,
+   "guestCode": "FD957E3A-594B-5F4A-A912-21B47D5CC842",
+   "email": "risi@gorigakso.gom",
+   "perEventNumber": 3,
+   "mailSent": true
+  },
+  {
+   "name": "佐野明子",
+   "attended": false,
+   "eventNo": 6,
+   "invitationCreated": false,
+   "guestCode": "66A20A55-1365-304D-8F45-894E402FAC85",
+   "email": "sanno@gmail.kp",
+   "perEventNumber": 2,
+   "mailSent": false
+  },
+  {
+   "name": "秋山恵子",
+   "attended": false,
+   "eventNo": 6,
+   "invitationCreated": false,
+   "guestCode": "DA7A3AC0-8839-F343-84BD-83CC8117C560",
+   "email": "ootana@gmail.cp",
+   "perEventNumber": 3,
+   "mailSent": false
+  },
+  {
+   "name": "谷下亨",
+   "attended": false,
+   "eventNo": 2,
+   "invitationCreated": true,
+   "guestCode": "54F39EDD-94C3-42B3-BC0E-53549677D0E3",
+   "email": "Touru@gmai.co",
+   "perEventNumber": 4,
+   "mailSent": false
+  },
+  {
+   "name": "深山明子",
+   "attended": false,
+   "eventNo": 2,
+   "invitationCreated": false,
+   "guestCode": "62004542-9314-2341-8B7D-C1C8E9445E67",
+   "email": "miyama@gmail.kp",
+   "perEventNumber": 5,
+   "mailSent": false
+  },
+  {
+   "name": "坂下恵子",
+   "attended": false,
+   "eventNo": 2,
+   "invitationCreated": true,
+   "guestCode": "944D8AC5-9DF5-BC40-82FA-18C9BC8639F4",
+   "email": "sakashita@gmail.cp",
+   "perEventNumber": 6,
+   "mailSent": false
+  },
+  {
+   "name": "太田芳子",
+   "attended": false,
+   "eventNo": 8,
+   "invitationCreated": false,
+   "guestCode": "28DA74FA-4F66-FB48-82F8-DF5B3B232875",
+   "email": "yoshiko@milk.gi",
+   "perEventNumber": 3,
+   "mailSent": false
+  },
+  {
+   "name": "深山明子",
+   "attended": false,
+   "eventNo": 8,
+   "invitationCreated": false,
+   "guestCode": "E55BD1B4-A510-2145-8B82-9FF8EA366C1B",
+   "email": "miyama@gmail.kp",
+   "perEventNumber": 4,
+   "mailSent": false
+  },
+  {
+   "name": "坂下恵子",
+   "attended": false,
+   "eventNo": 8,
+   "invitationCreated": false,
+   "guestCode": "22242188-37D9-974E-B65E-C65776EACE63",
+   "email": "sakashita@gmail.cp",
+   "perEventNumber": 5,
+   "mailSent": false
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": ["onLoad"],
+  "windowTitle": "イベント管理",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "txtEventHeader": {
+          "type": "text",
+          "text": "イベント",
+          "left": 24,
+          "top": 16,
+          "width": 120,
+          "height": 20,
+          "fontWeight": "bold"
+        },
+        "lblName": {
+          "type": "text",
+          "text": "イベント名",
+          "left": 24,
+          "top": 44,
+          "width": 90,
+          "height": 20
+        },
+        "inpName": {
+          "type": "input",
+          "dataSource": "Form.event.name",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 44,
+          "width": 300,
+          "height": 20
+        },
+        "lblVenue": {
+          "type": "text",
+          "text": "会場",
+          "left": 24,
+          "top": 72,
+          "width": 90,
+          "height": 20
+        },
+        "inpVenue": {
+          "type": "input",
+          "dataSource": "Form.event.venue",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 72,
+          "width": 300,
+          "height": 20
+        },
+        "lblDate": {
+          "type": "text",
+          "text": "開催日",
+          "left": 24,
+          "top": 100,
+          "width": 90,
+          "height": 20
+        },
+        "inpDate": {
+          "type": "input",
+          "dataSource": "Form.event.eventDate",
+          "dataSourceTypeHint": "date",
+          "dateFormat": "systemShort",
+          "left": 120,
+          "top": 100,
+          "width": 120,
+          "height": 20
+        },
+        "lblTime": {
+          "type": "text",
+          "text": "開催時刻",
+          "left": 260,
+          "top": 100,
+          "width": 80,
+          "height": 20
+        },
+        "inpTime": {
+          "type": "input",
+          "dataSource": "Form.event.eventTime",
+          "dataSourceTypeHint": "time",
+          "timeFormat": "HH_MM_SS",
+          "left": 344,
+          "top": 100,
+          "width": 76,
+          "height": 20
+        },
+        "txtGuestHeader": {
+          "type": "text",
+          "text": "来場予定者",
+          "left": 24,
+          "top": 136,
+          "width": 200,
+          "height": 20,
+          "fontWeight": "bold"
+        },
+        "lbGuests": {
+          "type": "listbox",
+          "dataSource": "Form.guests",
+          "currentItemSource": "Form.selectedGuest",
+          "left": 24,
+          "top": 160,
+          "width": 560,
+          "height": 220,
+          "resizingMode": "legacy",
+          "columns": [
+            {
+              "name": "colNo",
+              "dataSource": "This.perEventNumber",
+              "width": 50,
+              "minWidth": 40,
+              "truncateMode": "none",
+              "header": { "name": "hdrNo", "text": "番号" },
+              "footer": { "name": "ftrNo", "truncateMode": "none" }
+            },
+            {
+              "name": "colName",
+              "dataSource": "This.name",
+              "width": 160,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": { "name": "hdrName", "text": "氏名" },
+              "footer": { "name": "ftrName", "truncateMode": "none" }
+            },
+            {
+              "name": "colEmail",
+              "dataSource": "This.email",
+              "width": 200,
+              "minWidth": 120,
+              "truncateMode": "none",
+              "header": { "name": "hdrEmail", "text": "メールアドレス" },
+              "footer": { "name": "ftrEmail", "truncateMode": "none" }
+            },
+            {
+              "name": "colAttended",
+              "dataSource": "This.attended",
+              "booleanFormat": "受付済み;未受付",
+              "width": 80,
+              "minWidth": 60,
+              "truncateMode": "none",
+              "header": { "name": "hdrAttended", "text": "来場" },
+              "footer": { "name": "ftrAttended", "truncateMode": "none" }
+            },
+            {
+              "name": "colInvitation",
+              "dataSource": "This.invitationCreated",
+              "booleanFormat": "発行済み;未発行",
+              "width": 80,
+              "minWidth": 60,
+              "truncateMode": "none",
+              "header": { "name": "hdrInvitation", "text": "招待状" },
+              "footer": { "name": "ftrInvitation", "truncateMode": "none" }
+            }
+          ]
+        },
+        "btnAddGuest": {
+          "type": "button",
+          "text": "新規来場者",
+          "left": 24,
+          "top": 396,
+          "width": 110,
+          "height": 28,
+          "method": "ObjectMethods/btnAddGuest.4dm",
+          "events": ["onClick"]
+        },
+        "btnEditGuest": {
+          "type": "button",
+          "text": "編集",
+          "left": 146,
+          "top": 396,
+          "width": 90,
+          "height": 28,
+          "method": "ObjectMethods/btnEditGuest.4dm",
+          "events": ["onClick"]
+        },
+        "btnDeleteGuest": {
+          "type": "button",
+          "text": "削除",
+          "left": 248,
+          "top": 396,
+          "width": 90,
+          "height": 28,
+          "method": "ObjectMethods/btnDeleteGuest.4dm",
+          "events": ["onClick"]
+        },
+        "btnInvitations": {
+          "type": "button",
+          "text": "招待状発行",
+          "left": 380,
+          "top": 396,
+          "width": 110,
+          "height": 28,
+          "method": "ObjectMethods/btnInvitations.4dm",
+          "events": ["onClick"]
+        },
+        "btnBack": {
+          "type": "button",
+          "text": "戻る",
+          "left": 502,
+          "top": 396,
+          "width": 82,
+          "height": 28,
+          "action": "cancel",
+          "defaultButton": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "events": [],
+  "windowTitle": "招待状",
+  "destination": "detailPrinter",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "txtCompany": {
+          "type": "input",
+          "dataSource": "invCompanyName",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 40,
+          "top": 40,
+          "width": 300,
+          "height": 20,
+          "fontSize": 12
+        },
+        "txtTitle": {
+          "type": "text",
+          "text": "ご 招 待 状",
+          "left": 40,
+          "top": 90,
+          "width": 515,
+          "height": 30,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "textAlign": "center"
+        },
+        "txtGuestLabel": {
+          "type": "text",
+          "text": "様",
+          "left": 380,
+          "top": 160,
+          "width": 30,
+          "height": 20
+        },
+        "inpGuestName": {
+          "type": "input",
+          "dataSource": "invGuestName",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 200,
+          "top": 160,
+          "width": 170,
+          "height": 20,
+          "fontSize": 14,
+          "textAlign": "right"
+        },
+        "txtBody": {
+          "type": "text",
+          "text": "下記のとおりイベントを開催いたします。\nQRコードを受付までご提示ください。ご来場を心よりお待ちしております。",
+          "left": 40,
+          "top": 210,
+          "width": 515,
+          "height": 40,
+          "fontSize": 12
+        },
+        "lblEventName": {
+          "type": "text",
+          "text": "イベント名",
+          "left": 80,
+          "top": 270,
+          "width": 100,
+          "height": 20
+        },
+        "inpEventName": {
+          "type": "input",
+          "dataSource": "invEventName",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 190,
+          "top": 270,
+          "width": 365,
+          "height": 20
+        },
+        "lblEventVenue": {
+          "type": "text",
+          "text": "会場",
+          "left": 80,
+          "top": 295,
+          "width": 100,
+          "height": 20
+        },
+        "inpEventVenue": {
+          "type": "input",
+          "dataSource": "invEventVenue",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 190,
+          "top": 295,
+          "width": 365,
+          "height": 20
+        },
+        "lblEventDate": {
+          "type": "text",
+          "text": "開催日時",
+          "left": 80,
+          "top": 320,
+          "width": 100,
+          "height": 20
+        },
+        "inpEventDate": {
+          "type": "input",
+          "dataSource": "invEventDate",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 190,
+          "top": 320,
+          "width": 100,
+          "height": 20
+        },
+        "inpEventTime": {
+          "type": "input",
+          "dataSource": "invEventTime",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 300,
+          "top": 320,
+          "width": 80,
+          "height": 20
+        },
+        "picQR": {
+          "type": "input",
+          "dataSource": "invQRImage",
+          "dataSourceTypeHint": "picture",
+          "enterable": false,
+          "left": 480,
+          "top": 400,
+          "width": 120,
+          "height": 120,
+          "scale": "proportionalCenter"
+        },
+        "txtCodeLabel": {
+          "type": "text",
+          "text": "来場者コード",
+          "left": 40,
+          "top": 470,
+          "width": 100,
+          "height": 20,
+          "fontSize": 10
+        },
+        "inpGuestCode": {
+          "type": "input",
+          "dataSource": "invGuestCode",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 40,
+          "top": 490,
+          "width": 380,
+          "height": 18,
+          "fontSize": 10
+        }
+      }
+    }
+  ]
+}

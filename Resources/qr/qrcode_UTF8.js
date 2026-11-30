@@ -1,0 +1,2 @@
+/* * 2019-09-18 * QR Code Generator for JavaScript UTF8 Support (optional) * Copyright (c) 2011 Kazuhiko Arase * URL: www.d-project.com * Licensed under the MIT license */
+!function(n){n.stringToBytes=n.stringToBytesFuncs['UTF-8']}(qrcode);

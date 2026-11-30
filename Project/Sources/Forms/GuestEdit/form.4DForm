@@ -1,0 +1,95 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": [],
+  "windowTitle": "来場者",
+  "destination": "detailScreen",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "lblName": {
+          "type": "text",
+          "text": "氏名",
+          "left": 24,
+          "top": 24,
+          "width": 90,
+          "height": 20
+        },
+        "inpName": {
+          "type": "input",
+          "dataSource": "Form.guest.name",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 24,
+          "width": 240,
+          "height": 20
+        },
+        "lblEmail": {
+          "type": "text",
+          "text": "メールアドレス",
+          "left": 24,
+          "top": 52,
+          "width": 90,
+          "height": 20
+        },
+        "inpEmail": {
+          "type": "input",
+          "dataSource": "Form.guest.email",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 52,
+          "width": 240,
+          "height": 20
+        },
+        "lblCode": {
+          "type": "text",
+          "text": "来場者コード",
+          "left": 24,
+          "top": 80,
+          "width": 90,
+          "height": 20
+        },
+        "inpCode": {
+          "type": "input",
+          "dataSource": "Form.guest.guestCode",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "left": 120,
+          "top": 80,
+          "width": 240,
+          "height": 20
+        },
+        "btnOK": {
+          "type": "button",
+          "text": "OK",
+          "left": 196,
+          "top": 120,
+          "width": 80,
+          "height": 28,
+          "action": "accept",
+          "defaultButton": true
+        },
+        "btnCancel": {
+          "type": "button",
+          "text": "キャンセル",
+          "left": 284,
+          "top": 120,
+          "width": 80,
+          "height": 28,
+          "action": "cancel"
+        }
+      }
+    }
+  ]
+}

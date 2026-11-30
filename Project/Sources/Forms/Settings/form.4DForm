@@ -1,0 +1,97 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": [],
+  "windowTitle": "設定",
+  "destination": "detailScreen",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "lblCompany": {
+          "type": "text",
+          "text": "会社名",
+          "left": 24,
+          "top": 24,
+          "width": 90,
+          "height": 20
+        },
+        "inpCompany": {
+          "type": "input",
+          "dataSource": "Form.companyName",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 24,
+          "width": 280,
+          "height": 20
+        },
+        "lblPass1": {
+          "type": "text",
+          "text": "管理者パスワード",
+          "left": 24,
+          "top": 60,
+          "width": 90,
+          "height": 20
+        },
+        "inpPass1": {
+          "type": "input",
+          "dataSource": "Form.password1",
+          "dataSourceTypeHint": "text",
+          "passwordChar": "*",
+          "left": 120,
+          "top": 60,
+          "width": 280,
+          "height": 20
+        },
+        "lblPass2": {
+          "type": "text",
+          "text": "パスワード確認",
+          "left": 24,
+          "top": 88,
+          "width": 90,
+          "height": 20
+        },
+        "inpPass2": {
+          "type": "input",
+          "dataSource": "Form.password2",
+          "dataSourceTypeHint": "text",
+          "passwordChar": "*",
+          "left": 120,
+          "top": 88,
+          "width": 280,
+          "height": 20
+        },
+        "btnSave": {
+          "type": "button",
+          "text": "保存",
+          "left": 240,
+          "top": 132,
+          "width": 80,
+          "height": 28,
+          "method": "ObjectMethods/btnSave.4dm",
+          "events": ["onClick"],
+          "defaultButton": true
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 328,
+          "top": 132,
+          "width": 80,
+          "height": 28,
+          "action": "cancel"
+        }
+      }
+    }
+  ]
+}

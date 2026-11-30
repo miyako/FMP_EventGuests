@@ -1,0 +1,134 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": ["onLoad"],
+  "windowTitle": "イベント来場者管理",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "txtTitle": {
+          "type": "text",
+          "text": "イベント来場者管理",
+          "left": 24,
+          "top": 16,
+          "width": 400,
+          "height": 32,
+          "fontSize": 22,
+          "fontWeight": "bold"
+        },
+        "txtAbout": {
+          "type": "text",
+          "text": "イベントと来場予定者を登録し案内状をPDFで発行できます。\nPDFに記載されたQRコードの読み込みで来場を確認します。",
+          "left": 24,
+          "top": 52,
+          "width": 560,
+          "height": 40,
+          "fontSize": 12
+        },
+        "txtEventList": {
+          "type": "text",
+          "text": "イベント一覧",
+          "left": 24,
+          "top": 104,
+          "width": 200,
+          "height": 20,
+          "fontWeight": "bold"
+        },
+        "lbEvents": {
+          "type": "listbox",
+          "dataSource": "Form.events",
+          "currentItemSource": "Form.selectedEvent",
+          "left": 24,
+          "top": 128,
+          "width": 560,
+          "height": 220,
+          "resizingMode": "legacy",
+          "method": "ObjectMethods/lbEvents.4dm",
+          "events": ["onDoubleClick"],
+          "columns": [
+            {
+              "name": "colName",
+              "dataSource": "This.name",
+              "width": 200,
+              "minWidth": 120,
+              "truncateMode": "none",
+              "header": { "name": "hdrName", "text": "イベント名" },
+              "footer": { "name": "ftrName", "truncateMode": "none" }
+            },
+            {
+              "name": "colVenue",
+              "dataSource": "This.venue",
+              "width": 160,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": { "name": "hdrVenue", "text": "会場" },
+              "footer": { "name": "ftrVenue", "truncateMode": "none" }
+            },
+            {
+              "name": "colDate",
+              "dataSource": "This.eventDate",
+              "dateFormat": "systemShort",
+              "width": 100,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": { "name": "hdrDate", "text": "開催日" },
+              "footer": { "name": "ftrDate", "truncateMode": "none" }
+            },
+            {
+              "name": "colCount",
+              "dataSource": "This.expectedGuestCount",
+              "width": 80,
+              "minWidth": 60,
+              "truncateMode": "none",
+              "header": { "name": "hdrCount", "text": "来場予定者数" },
+              "footer": { "name": "ftrCount", "truncateMode": "none" }
+            }
+          ]
+        },
+        "btnOpen": {
+          "type": "button",
+          "text": "イベント管理",
+          "left": 24,
+          "top": 364,
+          "width": 130,
+          "height": 28,
+          "method": "ObjectMethods/btnOpen.4dm",
+          "events": ["onClick"]
+        },
+        "btnReception": {
+          "type": "button",
+          "text": "受付画面",
+          "left": 166,
+          "top": 364,
+          "width": 130,
+          "height": 28,
+          "method": "ObjectMethods/btnReception.4dm",
+          "events": ["onClick"]
+        },
+        "btnSettings": {
+          "type": "button",
+          "text": "設定",
+          "left": 308,
+          "top": 364,
+          "width": 100,
+          "height": 28,
+          "method": "ObjectMethods/btnSettings.4dm",
+          "events": ["onClick"]
+        }
+      }
+    }
+  ]
+}
