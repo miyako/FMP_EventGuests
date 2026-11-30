@@ -11,12 +11,16 @@
   "windowMaxHeight": 32767,
   "rightMargin": 20,
   "bottomMargin": 20,
-  "events": ["onLoad"],
+  "events": [
+    "onLoad"
+  ],
   "windowTitle": "イベント管理",
   "destination": "detailScreen",
   "method": "method.4dm",
   "pages": [
-    { "objects": {} },
+    {
+      "objects": {}
+    },
     {
       "objects": {
         "txtEventHeader": {
@@ -122,8 +126,14 @@
               "width": 50,
               "minWidth": 40,
               "truncateMode": "none",
-              "header": { "name": "hdrNo", "text": "番号" },
-              "footer": { "name": "ftrNo", "truncateMode": "none" }
+              "header": {
+                "name": "hdrNo",
+                "text": "番号"
+              },
+              "footer": {
+                "name": "ftrNo",
+                "truncateMode": "none"
+              }
             },
             {
               "name": "colName",
@@ -131,8 +141,14 @@
               "width": 160,
               "minWidth": 100,
               "truncateMode": "none",
-              "header": { "name": "hdrName", "text": "氏名" },
-              "footer": { "name": "ftrName", "truncateMode": "none" }
+              "header": {
+                "name": "hdrName",
+                "text": "氏名"
+              },
+              "footer": {
+                "name": "ftrName",
+                "truncateMode": "none"
+              }
             },
             {
               "name": "colEmail",
@@ -140,8 +156,14 @@
               "width": 200,
               "minWidth": 120,
               "truncateMode": "none",
-              "header": { "name": "hdrEmail", "text": "メールアドレス" },
-              "footer": { "name": "ftrEmail", "truncateMode": "none" }
+              "header": {
+                "name": "hdrEmail",
+                "text": "メールアドレス"
+              },
+              "footer": {
+                "name": "ftrEmail",
+                "truncateMode": "none"
+              }
             },
             {
               "name": "colAttended",
@@ -150,8 +172,14 @@
               "width": 80,
               "minWidth": 60,
               "truncateMode": "none",
-              "header": { "name": "hdrAttended", "text": "来場" },
-              "footer": { "name": "ftrAttended", "truncateMode": "none" }
+              "header": {
+                "name": "hdrAttended",
+                "text": "来場"
+              },
+              "footer": {
+                "name": "ftrAttended",
+                "truncateMode": "none"
+              }
             },
             {
               "name": "colInvitation",
@@ -160,10 +188,17 @@
               "width": 80,
               "minWidth": 60,
               "truncateMode": "none",
-              "header": { "name": "hdrInvitation", "text": "招待状" },
-              "footer": { "name": "ftrInvitation", "truncateMode": "none" }
+              "header": {
+                "name": "hdrInvitation",
+                "text": "招待状"
+              },
+              "footer": {
+                "name": "ftrInvitation",
+                "truncateMode": "none"
+              }
             }
-          ]
+          ],
+          "listboxType": "collection"
         },
         "btnAddGuest": {
           "type": "button",
@@ -173,7 +208,9 @@
           "width": 110,
           "height": 28,
           "method": "ObjectMethods/btnAddGuest.4dm",
-          "events": ["onClick"]
+          "events": [
+            "onClick"
+          ]
         },
         "btnEditGuest": {
           "type": "button",
@@ -183,7 +220,9 @@
           "width": 90,
           "height": 28,
           "method": "ObjectMethods/btnEditGuest.4dm",
-          "events": ["onClick"]
+          "events": [
+            "onClick"
+          ]
         },
         "btnDeleteGuest": {
           "type": "button",
@@ -193,7 +232,9 @@
           "width": 90,
           "height": 28,
           "method": "ObjectMethods/btnDeleteGuest.4dm",
-          "events": ["onClick"]
+          "events": [
+            "onClick"
+          ]
         },
         "btnInvitations": {
           "type": "button",
@@ -203,7 +244,9 @@
           "width": 110,
           "height": 28,
           "method": "ObjectMethods/btnInvitations.4dm",
-          "events": ["onClick"]
+          "events": [
+            "onClick"
+          ]
         },
         "btnBack": {
           "type": "button",
