@@ -8,7 +8,7 @@ with the project at `compatibilityVersion: 2102` and `tokenizedText: false`.
 | FileMaker (T0100_イベント / T0110_来場者 / M0000_システム) | 4D table.field | Note |
 |---|---|---|
 | `Ft_イベント名` | `Events.name` | |
-| `Fn_T0100イベントID` | `Events.eventID` | number field, 1-based |
+| `Fn_T0100イベントID` | `Events.ID` | folded into the autosequence primary key |
 | `Ft_会場` | `Events.venue` | |
 | `Fd_開催日` | `Events.eventDate` | date |
 | `Fi_開催時刻` | `Events.eventTime` | **Text**, see below |
