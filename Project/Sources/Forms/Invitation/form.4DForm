@@ -140,11 +140,11 @@
           "dataSource": "invQRImage",
           "dataSourceTypeHint": "picture",
           "enterable": false,
-          "left": 480,
-          "top": 400,
-          "width": 120,
-          "height": 120,
-          "scale": "proportionalCenter"
+          "left": 420,
+          "top": 384,
+          "width": 132,
+          "height": 132,
+          "pictureFormat": "scaled"
         },
         "txtCodeLabel": {
           "type": "text",

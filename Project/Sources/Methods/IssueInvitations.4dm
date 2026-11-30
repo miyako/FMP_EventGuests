@@ -2,7 +2,7 @@
 // guest of an event, mirroring the original app's 招待状発行 feature.
 // PDFs are printed from the Invitation print form and stored in the
 // invitationPDF BLOB field (the original Fo_案内PDF container).
-#DECLARE($event : Object)
+#DECLARE($event : Object; $reveal : Boolean)
 
 var invGuestName; invGuestCode; invEventName; invEventVenue; invEventDate; invEventTime; invCompanyName : Text
 var invQRImage : Picture
@@ -20,6 +20,8 @@ var $eventFolder : 4D.Folder
 var $out : 4D.Folder
 $out:=Folder(fk database folder).folder("invitations")
 $out.create()
+$eventFolder:=$out.folder(String($event.ID))
+$eventFolder.create()
 
 For each ($guest; $guests)
 	$pic:=QRGeneratePicture($guest.guestCode)
@@ -27,8 +29,6 @@ For each ($guest; $guests)
 		$guest.qrImage:=$pic
 
 		  // print one PDF per guest
-		$eventFolder:=$out.folder(String($event.ID))
-		$eventFolder.create()
 		$path:=$eventFolder.file("invitation_"+String($guest.perEventNumber)+".pdf").platformPath
 		$path:=Convert path system to POSIX($path)
 		invGuestName:=$guest.name
@@ -74,3 +74,7 @@ For each ($guest; $guests)
 		End if 
 	End if 
 End for each 
+
+If ($reveal)
+	SHOW ON DISK($eventFolder.platformPath; *)
+End if 

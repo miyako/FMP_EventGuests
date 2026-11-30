@@ -8,7 +8,7 @@ var $event : cs.EventsEntity
 $event:=ds.Events.query("name = :1"; "梅まつりin奈良駅").first()
 ASSERT($event#Null; "event exists")
 
-IssueInvitations($event)
+IssueInvitations($event; False)
 
 var $report : Object
 $report:=New object

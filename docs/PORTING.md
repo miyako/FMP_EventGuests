@@ -48,31 +48,72 @@ with the project at `compatibilityVersion: 2102` and `tokenizedText: false`.
 
 ## QR rendering pipeline (the hard part)
 
-`QREngine` is a one-object form: a web area plus the `qrcode.js` library the
-FileMaker add-on used. `QRGeneratePicture` → `QRWorkerMain` → the form method
-render one code per call. Every pitfall below was hit and verified:
+`QRGeneratePicture` → `QRWorkerMain` render one code per call in a worker
+process that runs `WA Run offscreen area` against `Resources/qr/qr.html`
+(the `qrcode.js` library the FileMaker add-on used). The area's `onEvent`
+callback (`QROffscreenEvent`) evaluates `makeQR()` on `On End URL Loading`
+and the command returns the GIF data URL directly — no window, no form, no
+polling. Every pitfall below was hit and verified:
 
-1. **The web area must be the system engine.** `webEngine: "embedded"` (CEF)
-   in this install never loads a page — helpers spawn but nothing loads, and
-   `WA Evaluate JavaScript` **blocks forever** returning `""`. Use
-   `"webEngine": "system"` (WKWebView).
-2. **WKWebView refuses `file://` subresources** for pages pushed with
-   `WA SET PAGE CONTENT`: `<script src="qrcode.js">` never loads while
-   `typeof makeQR` already answers. Inline the libraries into the HTML.
-3. **WA commands only work inside the form context.** From the process that
-   opened the dialog, `OBJECT Get pointer(Object named; …)` returns Null and
-   WA calls no-op silently. All web-area code lives in the form method.
-4. **Objects passed through `CALL WORKER` are copied** unless shared — a
+1. **The offscreen area uses the embedded engine (CEF) — and it works.**
+   The embedded engine never loads a page in an on-screen web area of this
+   install (that is why the first port drove a form with
+   `webEngine: "system"`), but `WA Run offscreen area` renders fine with
+   it, in the main process as well as inside a worker.
+2. **CEF loads `file://` subresources.** Unlike WKWebView, the raw
+   `qr.html` template referencing `<script src="qrcode.js">` works as-is —
+   no library inlining needed.
+3. **Configure the area with a plain object + `Formula(project method)`.**
+   The documented class-instance form (`Function onEvent`) also works in
+   the main process; the plain-object form is the one verified inside
+   worker processes, so that is what ships.
+4. **JavaScript argument separators are COMMAS.** `makeQR("…"; 'M'; 8; 16)`
+   is a silent JS syntax error — `WA Evaluate JavaScript` returns `""`
+   without any error anywhere. This bit twice.
+5. **The GIF comes back as a full data URL** — strip the `data:…;base64,`
+   prefix before `BASE64 DECODE` (the old form did the stripping; after the
+   refactor the caller does).
+6. **Objects passed through `CALL WORKER` are copied** unless shared — a
    `Signal` wrapped in a plain object arrives as a copy and its
-   `trigger()`/`release()` never wakes the caller. Pass the signal **directly**
-   as the parameter and return the result through it
+   `trigger()`/`release()` never wakes the caller. Pass the signal
+   **directly** as the parameter and return the result through it
    (`Use($signal) … End use` + `trigger()`).
-5. **`DIALOG(form; data; *)` is non-blocking; the form closes itself with
-   `ACCEPT`.** 4D manages the window cleanup — do not `CLOSE WINDOW`. The
-   worker polls the form-data flag (`qrDone`) with `DELAY PROCESS` yields,
-   which is also what lets the form events run.
-6. **`Blob` has no `.size` member** in 21.2 — reading it raises -10716
+7. **`Blob` has no `.size` member** in 21.2 — reading it raises -10716
    "Object or Collection Expected". Use the `Blob size` command.
+8. **dotSize 8 / margin 16 render at 2×** (264 px for a version-3 UUID QR)
+   so the code stays crisp when the form scales it into a 132 pt box.
+
+Form-era notes (the `QREngine` form this replaced): the on-screen web area
+needed `webEngine: "system"`, WKWebView refused `file://` subresources for
+`WA SET PAGE CONTENT` (libraries had to be inlined), WA commands only
+worked from inside the form method, and the non-blocking
+`DIALOG(form; data; *)` closed itself with `ACCEPT` while the worker
+polled a form-data flag.
+
+## Printing the invitation
+
+`IssueInvitations` prints the `Invitation` form per guest with
+`SET PRINT OPTION(Destination option; 3; $path)` + `OPEN PRINTING JOB` /
+`PRINT FORM` / `CLOSE PRINTING JOB`, then waits for the PDF file to exist,
+exceed 1000 bytes and stabilise before reading it into `invitationPDF`.
+
+1. **PRINT FORM shifts the whole form by the page-setup margins and clips
+   to the printable area.** With the default macOS margins (0.25 in = 18 pt)
+   a form sized to the full A4 page (595 pt) only prints inside
+   x ∈ [18, 577] — the PDF page is still 595 pt wide, but a clip rectangle
+   `18 … 577 … W n` in the content stream cuts everything beyond. The
+   original layout's QR box (x 480–600) was largely unprintable, which is
+   why the QR came out truncated on the right. Keep right-edge objects
+   inside x ≤ 577 (and the body above the `markerBody` line).
+2. **Picture inputs default to `truncatedCenter`** — an image larger than
+   the object is cropped, not scaled. `picQR` now sets
+   `"pictureFormat": "scaled"` and a 132 pt box that matches the 2× QR
+   GIF. (A stray `scale: "proportionalCenter"` key on the object was
+   removed as well.)
+3. `IssueInvitations($event; $reveal)` takes a second parameter: when
+   `$reveal` is `True` it calls `SHOW ON DISK` on the event's PDF folder
+   after issuing (the EventManager button passes `True`, tests pass
+   `False`).
 7. **JS strings for `WA Evaluate JavaScript` use commas**, not 4D semicolons:
    `makeQR('x', 'M', 4, 8)`.
 8. **`File.path` returns path tokens unresolved** (`/PACKAGE/…`); build real

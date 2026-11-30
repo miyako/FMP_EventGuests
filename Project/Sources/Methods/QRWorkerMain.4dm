@@ -1,31 +1,23 @@
-// QRWorkerMain -- body of the qrWorker process: hosts the QREngine form
-// The signal and the payload code arrive as direct parameters (objects
-// passed through CALL WORKER are copied unless they are shared, and a
-// Signal is shared). The rendered QR comes back as base64 text through
-// the shared signal.
-// The form is displayed with DIALOG...* (non-blocking) and closes itself
-// with ACCEPT once the render finished; 4D manages the window cleanup,
-// so the worker never calls CLOSE WINDOW.
+// QRWorkerMain -- body of the qrWorker process: renders one QR code in an
+// offscreen web area (WA Run offscreen area). The area lives only for the
+// duration of the call, needs no window and no form, and the rendered GIF
+// comes back as a base64 data URL in the area result.
+// The signal and the payload code arrive as direct parameters (a Signal
+// passed through CALL WORKER is shared, not copied).
 #DECLARE($signal : 4D.Signal; $code : Text)
 
-var $form : Object
-$form:=New object
-$form.code:=$code
-$form.qrDone:=False
-$form.qrB64:=""
+var $config : Object
+$config:=New object
+$config.area:="qrOffscreen"
+$config.url:=File("/RESOURCES/qr/qr.html")
+$config.code:=$code
+$config.timeout:=20
+$config.onEvent:=Formula(QROffscreenEvent)
 
-var $window : Integer
-$window:=Open form window("QREngine"; Plain form window; Horizontally centered; Vertically centered)
-DIALOG("QREngine"; $form; *)
-
-  // the form renders during event processing; yield until it is done
-var $i : Integer
-While (($i<100) && ($form.qrDone=False))
-	DELAY PROCESS(Current process; 3)
-	$i+=1
-End while 
+var $qrB64 : Text
+$qrB64:=WA Run offscreen area($config)
 
 Use($signal)
-	$signal.qrB64:=$form.qrB64
+	$signal.qrB64:=$qrB64
 End use 
 $signal.trigger()

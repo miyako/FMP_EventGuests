@@ -9,8 +9,8 @@ checked in at the reception desk by scanning the code.
 ## Requirements
 
 - 4D 21.2 LTS (developed and tested with build 21.100691, macOS arm64)
-- The web area of the QR engine requires the **system** web engine
-  (`webEngine: "system"`); see docs/PORTING.md for why.
+- The QR engine renders in an offscreen web area (`WA Run offscreen
+  area`); see docs/PORTING.md for the web-engine findings.
 
 ## Running
 
@@ -34,12 +34,15 @@ Admin-protected screens (イベント管理, 設定) are gated by `AdminPassword
 invitation:
 
 1. renders the guest's UUID as a QR code (`QRGeneratePicture` — a worker
-   process hosting the `QREngine` form, which drives the same `qrcode.js`
-   library the FileMaker add-on used, through a web area),
+   process driving the same `qrcode.js` library the FileMaker add-on used
+   through `WA Run offscreen area`),
 2. prints the `Invitation` form to
    `invitations/<eventID>/invitation_<perEventNumber>.pdf`,
 3. stores the PDF in the guest record (`invitationPDF`) and sets
    `invitationCreated`.
+
+   Call it as `IssueInvitations($event; True)` to reveal the PDF folder in
+   the Finder afterwards — the 招待状発行 button does exactly that.
 
 ## Tests
 
@@ -65,9 +68,10 @@ Both write a JSON report to `output/` and log `PASS` on success.
 
 ```
 Project/Sources/Forms/    Launcher, EventManager, GuestEditor, Reception,
-                          Settings, AdminPassword, Invitation (print), QREngine
+                          Settings, AdminPassword, Invitation (print)
 Project/Sources/Methods/  Start, SeedDatabase, GetSettings, ValidateAdminPassword,
                           NewGuestCode, CheckInGuest, QRGeneratePicture,
+                          QRWorkerMain, QROffscreenEvent,
                           QRWorkerMain, IssueInvitations, Open* screen openers,
                           Test_* test harnesses, dump_on_err (error reporter)
 Resources/qr/             qrcode.js + UTF-8 table extracted from the FileMaker
